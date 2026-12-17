@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "input_sha256": "95654e89b428f270d66fcba851f2ded23f6735d3fedaba91f5e45aaab23e4312",
+  "counts": {
+    "feasible_q_cells": 41874,
+    "infeasible_q_cells": 6126,
+    "baseline_rows": 3840,
+    "replayed_schedules": 1920,
+    "cases": 960,
+    "bench_rows": 5760
+  },
+  "max_errors": {
+    "q_cell_abs_s": 2.7284841053187847e-12,
+    "timing_abs_s": 3.637978807091713e-12,
+    "energy_abs_J": 4.470348358154297e-08,
+    "energy_balance_abs_J": 5.960464477539063e-08,
+    "terminal_min_abs_J": 4.971516318619251e-07
+  },
+  "solver_status": {
+    "optimal": 76,
+    "situation1": 4,
+    "timelimit": 880
+  },
+  "tolerances": {
+    "seconds": 1e-07,
+    "joules": 0.0001
+  },
+  "scope": "Feasibility, accounting, baseline reruns and HMK-HMA Q=1..50. No independent solver optimality certificate."
+}

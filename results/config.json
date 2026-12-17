@@ -1,0 +1,17 @@
+{
+  "solver": "scip",
+  "limit_seconds": 1.5,
+  "jobs": 7,
+  "instances": 960,
+  "input_sha256": "95654e89b428f270d66fcba851f2ded23f6735d3fedaba91f5e45aaab23e4312",
+  "elapsed_s": 217.33784580000793,
+  "python": "3.12.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "pyscipopt": "6.3.0",
+    "gurobipy": "14.0.0"
+  }
+}
